@@ -8,4 +8,4 @@ This project has 3 main purposes behind it.
 
 3.  I program when I'm bored. It's a good puzzle to solve.
 
-My current version is 0.0.3. 
+My current version is 0.0.7. 
