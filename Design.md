@@ -12,3 +12,8 @@ A Node is a representation of a processor (CPU, Pi, etc.,) that is running an in
 * A Device shall contain 1 + n Channels.
 ### Channel
 * A Channel is an integr in the range of 0-255.
+##Command
+###Generalized Commands
+* The Initialize Command shall complete construction of a commanded object.
+###Device Commands
+* For a Device, the Initialize Command shall provide a common name for the device.
